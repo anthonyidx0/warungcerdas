@@ -1,0 +1,55 @@
+   vektor             model  parameter  kategori  satuan  rata2  detik
+char+word LogReg (seimbang)     10.000     0.904   0.899  0.902  0.700
+char+word            LogReg    100.000     0.903   0.893  0.898  0.600
+ char 2-4            LogReg     10.000     0.903   0.889  0.896  0.600
+char+word         LinearSVC      1.000     0.905   0.883  0.894  0.200
+ char 2-4 LogReg (seimbang)     10.000     0.896   0.889  0.892  0.500
+char+word         LinearSVC      3.000     0.903   0.878  0.890  0.300
+char+word         LinearSVC      0.300     0.904   0.877  0.890  0.200
+char+word            LogReg     10.000     0.902   0.875  0.888  0.700
+char+word            LogReg      1.000     0.901   0.870  0.886  0.700
+ char 2-4            LogReg    100.000     0.895   0.876  0.886  0.600
+ char 2-4         LinearSVC      0.300     0.888   0.867  0.878  0.100
+ char 2-4         LinearSVC      1.000     0.884   0.858  0.871  0.200
+
+Ambang yakin = 0.36 (VAL: 87% nama dianggap yakin, benar 90.1%)
+
+TEST kategori: macro-F1 0.912, akurasi 0.904
+                       precision    recall  f1-score   support
+
+          Bahan Pokok       1.00      0.76      0.86        46
+     Bumbu & Penyedap       0.97      0.95      0.96        41
+     Kebersihan Rumah       0.90      1.00      0.95        28
+           Kopi & Teh       1.00      0.95      0.97        20
+            Lain-lain       1.00      0.58      0.74        36
+Makanan Ringan & Roti       0.64      1.00      0.78        43
+  Mi & Makanan Instan       0.97      0.82      0.89        38
+              Minuman       1.00      0.97      0.99        34
+        Minyak Goreng       0.94      1.00      0.97        30
+       Perawatan Diri       0.91      1.00      0.95        50
+                 Susu       0.95      1.00      0.98        21
+
+             accuracy                           0.90       387
+            macro avg       0.94      0.91      0.91       387
+         weighted avg       0.93      0.90      0.90       387
+
+
+TEST satuan: macro-F1 0.900, akurasi 0.873
+              precision    recall  f1-score   support
+
+       botol       1.00      0.79      0.88        33
+     bungkus       0.81      0.91      0.85        64
+         dus       1.00      1.00      1.00        17
+      kaleng       1.00      1.00      1.00         9
+          kg       0.96      0.77      0.86        31
+       liter       0.84      1.00      0.91        16
+         pak       0.89      0.89      0.89        46
+         pcs       0.88      0.85      0.86       115
+     renceng       1.00      1.00      1.00        22
+      sachet       0.69      0.79      0.74        34
+
+    accuracy                           0.87       387
+   macro avg       0.91      0.90      0.90       387
+weighted avg       0.88      0.87      0.87       387
+
+TEST ambang yakin: {'cakupan': 0.9276485788113695, 'benar_saat_yakin': 0.8440111420612814, 'benar_keduanya_semua': 0.8113695090439277}

@@ -1,0 +1,24 @@
+# Blueprint Render (opsional). Rahasia (sync: false) diisi manual di dashboard Render, tidak pernah ditulis di sini.
+services:
+  - type: web
+    name: warungcerdas-backend
+    runtime: node
+    plan: free
+    buildCommand: pnpm install --frozen-lockfile --prod=false && pnpm build
+    startCommand: pnpm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: OWNER_PASSWORD
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+      - key: AI_SERVICE_URL
+        sync: false
+      - key: AI_API_KEY
+        sync: false

@@ -1,0 +1,15 @@
+// Logo warung: kanopi kunyit dengan renceng menggantung (sama dengan layar masuk). Garis mengikuti warna teks sekitarnya.
+export default function Logo({ className = 'size-10' }) {
+  return (
+    <svg viewBox="-1 -1 106 117" className={className} fill="none" aria-hidden="true">
+  <rect x="0" y="0" width="104" height="9" rx="4.5" fill="#FFC21A"/>
+  <path transform="translate(4 8)" d="M0 0H24V16C24 19.1826 22.7357 22.2348 20.4853 24.4853C18.2348 26.7357 15.1826 28 12 28C8.8174 28 5.76515 26.7357 3.51472 24.4853C1.26428 22.2348 0 19.1826 0 16L0 0Z" fill="#FFC21A"/>
+  <path transform="translate(28 8)" d="M0 0H24V16C24 19.1826 22.7357 22.2348 20.4853 24.4853C18.2348 26.7357 15.1826 28 12 28C8.8174 28 5.76515 26.7357 3.51472 24.4853C1.26428 22.2348 0 19.1826 0 16L0 0Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.5"/>
+  <path transform="translate(52 8)" d="M0 0H24V16C24 19.1826 22.7357 22.2348 20.4853 24.4853C18.2348 26.7357 15.1826 28 12 28C8.8174 28 5.76515 26.7357 3.51472 24.4853C1.26428 22.2348 0 19.1826 0 16L0 0Z" fill="#FFC21A"/>
+  <path transform="translate(76 8)" d="M0 0H24V16C24 19.1826 22.7357 22.2348 20.4853 24.4853C18.2348 26.7357 15.1826 28 12 28C8.8174 28 5.76515 26.7357 3.51472 24.4853C1.26428 22.2348 0 19.1826 0 16L0 0Z" fill="var(--color-surface)" stroke="currentColor" stroke-width="1.5"/>
+  <g transform="rotate(-2 28 30)"><rect x="27.25" y="30" width="1.5" height="10" fill="currentColor"/><rect x="22" y="40.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="22" y="55.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="22" y="70.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/></g>
+  <g transform="rotate(-1.5 52 30)"><rect x="51.25" y="30" width="1.5" height="10" fill="currentColor"/><rect x="46" y="40.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="46" y="55.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="46" y="70.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="46" y="85.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/></g>
+  <g transform="rotate(-2 76 30)"><rect x="75.25" y="30" width="1.5" height="10" fill="currentColor"/><rect x="70" y="40.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="70" y="55.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="70" y="70.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="70" y="85.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/><rect x="70" y="100.5" width="12" height="11" rx="2" fill="#FFC21A" stroke="currentColor" stroke-width="1.2"/></g>
+    </svg>
+  );
+}

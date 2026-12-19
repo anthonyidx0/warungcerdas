@@ -1,0 +1,263 @@
+batch_id,product_id,waktu_masuk,jumlah_masuk,harga_beli_satuan,tanggal_exp,pemasok,sisa_per_tgl_acuan,status_batch,tanggal_tindakan,status_exp_per_tgl_acuan,hari_menuju_exp,sumber_data
+B00001,P001,2026-09-01 06:00:00,66.0,12550,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00002,P002,2026-09-01 06:00:00,37.0,16900,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00003,P003,2026-09-01 06:00:00,46.0,28000,2026-09-09,Stok awal,0.0,habis,,Kedaluwarsa,-83.0,data simulasi
+B00004,P004,2026-09-01 06:00:00,16.0,11800,2027-02-27,Stok awal,0.0,habis,,Aman,88.0,data simulasi
+B00005,P005,2026-09-01 06:00:00,10.0,2500,2027-09-08,Stok awal,0.0,habis,,Aman,281.0,data simulasi
+B00006,P006,2026-09-01 06:00:00,151.0,3000,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00007,P007,2026-09-01 06:00:00,85.0,2850,2026-12-20,Stok awal,0.0,habis,,Hampir kedaluwarsa,19.0,data simulasi
+B00008,P008,2026-09-01 06:00:00,56.0,2900,2027-04-10,Stok awal,0.0,habis,,Aman,130.0,data simulasi
+B00009,P009,2026-09-01 06:00:00,31.0,3200,2027-03-05,Stok awal,0.0,habis,,Aman,94.0,data simulasi
+B00010,P010,2026-09-01 06:00:00,21.0,4750,2027-01-15,Stok awal,0.0,habis,,Aman,45.0,data simulasi
+B00011,P011,2026-09-01 06:00:00,32.0,17650,2027-06-02,Stok awal,0.0,habis,,Aman,183.0,data simulasi
+B00012,P012,2026-09-01 06:00:00,27.0,15000,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00013,P013,2026-09-01 06:00:00,10.0,9500,2027-08-19,Stok awal,0.0,habis,,Aman,261.0,data simulasi
+B00014,P014,2026-09-01 06:00:00,40.0,900,2027-06-23,Stok awal,0.0,habis,,Aman,204.0,data simulasi
+B00015,P015,2026-09-01 06:00:00,84.0,450,2027-11-13,Stok awal,0.0,habis,,Aman,347.0,data simulasi
+B00016,P016,2026-09-01 06:00:00,58.0,450,2027-06-14,Stok awal,0.0,habis,,Aman,195.0,data simulasi
+B00017,P017,2026-09-01 06:00:00,47.0,450,2027-06-29,Stok awal,0.0,habis,,Aman,210.0,data simulasi
+B00018,P018,2026-09-01 06:00:00,81.0,2800,2027-06-27,Stok awal,0.0,habis,,Aman,208.0,data simulasi
+B00019,P019,2026-09-01 06:00:00,32.0,3850,2026-12-04,Stok awal,0.0,habis,,Hampir kedaluwarsa,3.0,data simulasi
+B00020,P020,2026-09-01 06:00:00,40.0,950,2027-07-02,Stok awal,0.0,habis,,Aman,213.0,data simulasi
+B00021,P021,2026-09-01 06:00:00,133.0,1350,2027-06-04,Stok awal,0.0,habis,,Aman,185.0,data simulasi
+B00022,P022,2026-09-01 06:00:00,40.0,1700,2027-04-28,Stok awal,0.0,habis,,Aman,148.0,data simulasi
+B00023,P023,2026-09-01 06:00:00,7.0,6600,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00024,P024,2026-09-01 06:00:00,11.0,11450,2027-06-09,Stok awal,0.0,habis,,Aman,190.0,data simulasi
+B00025,P025,2026-09-01 06:00:00,56.0,1250,2026-12-10,Stok awal,0.0,habis,,Hampir kedaluwarsa,9.0,data simulasi
+B00026,P026,2026-09-01 06:00:00,11.0,9300,2027-01-31,Stok awal,0.0,habis,,Aman,61.0,data simulasi
+B00027,P027,2026-09-01 06:00:00,36.0,2050,2027-01-26,Stok awal,0.0,habis,,Aman,56.0,data simulasi
+B00028,P028,2026-09-01 06:00:00,30.0,1850,2027-02-20,Stok awal,0.0,habis,,Aman,81.0,data simulasi
+B00029,P029,2026-09-01 06:00:00,29.0,4100,2026-09-06,Stok awal,0.0,dipisah,2026-09-12,Kedaluwarsa,-86.0,data simulasi
+B00030,P030,2026-09-01 06:00:00,18.0,3800,2028-05-22,Stok awal,0.0,habis,,Aman,538.0,data simulasi
+B00031,P031,2026-09-01 06:00:00,40.0,900,2027-09-18,Stok awal,0.0,habis,,Aman,291.0,data simulasi
+B00032,P032,2026-09-01 06:00:00,7.0,8450,2028-01-05,Stok awal,0.0,habis,,Aman,400.0,data simulasi
+B00033,P033,2026-09-01 06:00:00,6.0,3550,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00034,P034,2026-09-01 06:00:00,43.0,1150,2028-03-19,Stok awal,0.0,habis,,Aman,474.0,data simulasi
+B00035,P035,2026-09-01 06:00:00,13.0,4200,2028-08-28,Stok awal,0.0,habis,,Aman,636.0,data simulasi
+B00036,P036,2026-09-01 06:00:00,40.0,800,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00037,P037,2026-09-01 06:00:00,10.0,3950,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00038,P038,2026-09-01 06:00:00,20.0,1850,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00039,P039,2026-09-01 06:00:00,8.0,3100,,Stok awal,1.0,aktif,,Belum dicatat,,data simulasi
+B00040,P040,2026-09-01 06:00:00,10.0,800,,Stok awal,0.0,habis,,Belum dicatat,,data simulasi
+B00041,P005,2026-09-04 08:06:01,20.0,2600,2028-06-01,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,548.0,data simulasi
+B00042,P023,2026-09-04 08:50:47,12.0,6650,2028-04-05,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,491.0,data simulasi
+B00043,P029,2026-09-04 08:33:03,10.0,4150,2026-09-09,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-09-11,Kedaluwarsa,-83.0,data simulasi
+B00044,P001,2026-09-06 08:24:09,100.0,12300,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00045,P017,2026-09-06 07:57:06,120.0,450,2027-09-04,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,277.0,data simulasi
+B00046,P034,2026-09-06 07:47:56,120.0,1100,2028-06-30,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,577.0,data simulasi
+B00047,P035,2026-09-06 07:30:48,24.0,4300,2029-10-29,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,1063.0,data simulasi
+B00048,P014,2026-09-07 07:55:33,120.0,950,2027-10-01,Sales distributor,0.0,habis,,Aman,304.0,data simulasi
+B00049,P019,2026-09-07 07:45:37,48.0,3850,2027-05-06,Sales distributor,0.0,habis,,Aman,156.0,data simulasi
+B00050,P031,2026-09-07 07:09:56,120.0,950,2028-08-13,Sales distributor,0.0,habis,,Aman,621.0,data simulasi
+B00051,P002,2026-09-07 07:19:31,40.0,16600,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00052,P007,2026-09-07 08:02:46,120.0,2800,2027-04-02,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,122.0,data simulasi
+B00053,P011,2026-09-07 08:10:00,36.0,17700,2027-09-05,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,278.0,data simulasi
+B00054,P013,2026-09-07 07:19:24,24.0,9500,2028-02-26,Sales distributor,0.0,habis,,Aman,452.0,data simulasi
+B00055,P015,2026-09-07 07:25:25,120.0,450,2028-02-07,Sales distributor,0.0,habis,,Aman,433.0,data simulasi
+B00056,P018,2026-09-07 08:34:16,120.0,2800,2028-04-04,Sales distributor,23.0,aktif,,Aman,490.0,data simulasi
+B00057,P020,2026-09-07 08:06:26,120.0,900,2027-10-08,Sales distributor,0.0,habis,,Aman,311.0,data simulasi
+B00058,P022,2026-09-07 07:15:44,100.0,1700,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00059,P025,2026-09-07 07:55:57,120.0,1300,2027-06-03,Sales distributor,0.0,habis,,Aman,184.0,data simulasi
+B00060,P029,2026-09-07 07:56:48,10.0,4150,2026-09-11,Sales distributor,0.0,diretur,2026-09-12,Kedaluwarsa,-81.0,data simulasi
+B00061,P032,2026-09-07 07:08:33,12.0,8750,2029-11-08,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,1073.0,data simulasi
+B00062,P010,2026-09-08 07:59:35,24.0,4800,2027-05-23,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,173.0,data simulasi
+B00063,P027,2026-09-08 08:57:02,48.0,1950,2027-07-01,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,212.0,data simulasi
+B00064,P036,2026-09-08 07:48:30,120.0,800,,Belanja sendiri (grosir/pasar),3.0,aktif,,Belum dicatat,,data simulasi
+B00065,P028,2026-09-09 07:22:47,40.0,1800,2027-04-03,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,123.0,data simulasi
+B00066,P003,2026-09-10 08:53:35,15.0,26650,2026-09-26,Sales distributor,0.0,habis,,Kedaluwarsa,-66.0,data simulasi
+B00067,P038,2026-09-10 07:46:25,50.0,1850,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00068,P008,2026-09-10 07:30:43,80.0,2900,2027-05-10,Sales distributor,0.0,habis,,Aman,160.0,data simulasi
+B00069,P009,2026-09-10 07:15:41,48.0,3150,2027-04-23,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,143.0,data simulasi
+B00070,P029,2026-09-10 08:50:44,10.0,4000,2026-09-15,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-09-21,Kedaluwarsa,-77.0,data simulasi
+B00071,P012,2026-09-11 08:25:08,36.0,15200,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00072,P026,2026-09-11 07:17:36,24.0,9150,2027-05-31,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,181.0,data simulasi
+B00073,P004,2026-09-12 08:50:31,20.0,11500,2027-05-24,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,174.0,data simulasi
+B00074,P021,2026-09-12 07:34:01,120.0,1300,2027-09-13,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,286.0,data simulasi
+B00075,P006,2026-09-14 07:00:15,200.0,2950,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00076,P003,2026-09-14 08:02:40,15.0,27500,2026-10-03,Sales distributor,0.0,habis,,Kedaluwarsa,-59.0,data simulasi
+B00077,P016,2026-09-14 07:36:37,120.0,450,2028-04-23,Sales distributor,0.0,habis,,Aman,509.0,data simulasi
+B00078,P030,2026-09-14 08:33:13,24.0,3700,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00079,P029,2026-09-14 08:27:22,10.0,4050,2026-09-19,Sales distributor,0.0,habis,,Kedaluwarsa,-73.0,data simulasi
+B00080,P033,2026-09-14 08:59:39,12.0,3450,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00081,P037,2026-09-14 07:18:59,12.0,3950,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00082,P003,2026-09-16 07:40:52,15.0,26450,2026-10-05,Belanja sendiri (grosir/pasar),0.0,habis,,Kedaluwarsa,-57.0,data simulasi
+B00083,P029,2026-09-16 08:43:07,10.0,3950,2026-09-21,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-09-25,Kedaluwarsa,-71.0,data simulasi
+B00084,P002,2026-09-17 07:00:40,50.0,16600,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00085,P039,2026-09-17 08:43:08,24.0,3100,2029-05-16,Sales distributor,0.0,habis,,Aman,897.0,data simulasi
+B00086,P003,2026-09-19 07:03:32,15.0,27150,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00087,P015,2026-09-20 07:25:30,120.0,450,2028-03-11,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,466.0,data simulasi
+B00088,P024,2026-09-21 07:25:57,24.0,11250,2027-09-04,Sales distributor,0.0,habis,,Aman,277.0,data simulasi
+B00089,P029,2026-09-21 07:48:47,10.0,3950,2026-09-26,Sales distributor,0.0,diretur,2026-09-27,Kedaluwarsa,-66.0,data simulasi
+B00090,P040,2026-09-21 08:50:16,20.0,800,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00091,P001,2026-09-21 08:12:45,100.0,12150,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00092,P019,2026-09-21 07:26:53,48.0,3800,2027-07-13,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,224.0,data simulasi
+B00093,P029,2026-09-22 08:53:01,10.0,3900,2026-09-27,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-10-01,Kedaluwarsa,-65.0,data simulasi
+B00094,P003,2026-09-23 08:21:37,15.0,26200,2026-10-09,Belanja sendiri (grosir/pasar),0.0,habis,,Kedaluwarsa,-53.0,data simulasi
+B00095,P018,2026-09-23 07:04:15,120.0,2850,2028-01-07,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,402.0,data simulasi
+B00096,P027,2026-09-23 08:29:53,48.0,2000,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00097,P011,2026-09-24 07:36:07,48.0,17500,2027-10-29,Sales distributor,0.0,habis,,Aman,332.0,data simulasi
+B00098,P007,2026-09-24 07:40:22,120.0,2850,2027-05-03,Sales distributor,0.0,habis,,Aman,153.0,data simulasi
+B00099,P021,2026-09-24 07:04:14,240.0,1350,2027-10-26,Sales distributor,26.0,aktif,,Aman,329.0,data simulasi
+B00100,P012,2026-09-24 08:49:47,36.0,15300,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00101,P003,2026-09-25 08:23:42,15.0,26900,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00102,P008,2026-09-26 07:41:34,80.0,2900,2027-06-07,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,188.0,data simulasi
+B00103,P035,2026-09-26 07:54:47,24.0,4150,2029-09-24,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,1028.0,data simulasi
+B00104,P006,2026-09-27 07:18:41,160.0,3000,2027-06-16,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,197.0,data simulasi
+B00105,P029,2026-09-28 08:26:39,10.0,4050,2026-10-03,Sales distributor,0.0,habis,,Kedaluwarsa,-59.0,data simulasi
+B00106,P023,2026-09-28 08:56:21,12.0,6500,2028-03-31,Sales distributor,0.0,habis,,Aman,486.0,data simulasi
+B00107,P002,2026-09-28 08:40:48,50.0,16100,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00108,P004,2026-09-28 07:09:47,20.0,11950,2027-05-07,Sales distributor,0.0,habis,,Aman,157.0,data simulasi
+B00109,P032,2026-09-28 08:51:57,12.0,8600,2029-10-19,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,1053.0,data simulasi
+B00110,P030,2026-09-29 07:56:34,24.0,3750,2030-01-04,Belanja sendiri (grosir/pasar),4.0,aktif,,Aman,1130.0,data simulasi
+B00111,P003,2026-09-30 07:24:19,15.0,26750,2026-10-18,Belanja sendiri (grosir/pasar),0.0,habis,,Kedaluwarsa,-44.0,data simulasi
+B00112,P009,2026-10-01 07:58:10,48.0,3300,2027-06-20,Sales distributor,0.0,habis,,Aman,201.0,data simulasi
+B00113,P005,2026-10-01 07:18:43,20.0,2450,2028-06-16,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,563.0,data simulasi
+B00114,P026,2026-10-01 08:38:43,24.0,8850,2027-07-02,Sales distributor,0.0,habis,,Aman,213.0,data simulasi
+B00115,P029,2026-10-01 07:26:32,10.0,3950,2026-10-06,Sales distributor,0.0,dipisah,2026-10-07,Kedaluwarsa,-56.0,data simulasi
+B00116,P010,2026-10-02 08:44:43,24.0,4800,2027-05-24,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,174.0,data simulasi
+B00117,P028,2026-10-02 07:49:17,40.0,1800,2027-06-16,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,197.0,data simulasi
+B00118,P001,2026-10-03 07:09:31,100.0,12950,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00119,P014,2026-10-04 07:57:40,60.0,950,2027-09-03,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,276.0,data simulasi
+B00120,P025,2026-10-05 07:35:05,120.0,1300,,Sales distributor,18.0,aktif,,Belum dicatat,,data simulasi
+B00121,P003,2026-10-05 08:44:28,15.0,27850,2026-10-20,Sales distributor,0.0,habis,,Kedaluwarsa,-42.0,data simulasi
+B00122,P015,2026-10-05 07:10:21,240.0,450,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00123,P029,2026-10-05 08:41:14,10.0,3950,2026-10-10,Sales distributor,0.0,habis,,Kedaluwarsa,-52.0,data simulasi
+B00124,P037,2026-10-05 08:27:35,24.0,3950,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00125,P018,2026-10-05 07:31:49,120.0,2700,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00126,P002,2026-10-06 08:37:02,50.0,16400,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00127,P038,2026-10-06 08:18:49,50.0,1750,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00128,P029,2026-10-07 07:39:59,10.0,4050,2026-10-12,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-10-14,Kedaluwarsa,-50.0,data simulasi
+B00129,P013,2026-10-08 08:03:58,24.0,9750,2028-02-09,Sales distributor,0.0,habis,,Aman,435.0,data simulasi
+B00130,P027,2026-10-08 07:27:25,72.0,2100,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00131,P034,2026-10-08 08:00:16,120.0,1100,,Sales distributor,1.0,aktif,,Belum dicatat,,data simulasi
+B00132,P003,2026-10-08 07:59:40,15.0,27800,2026-10-27,Sales distributor,0.0,habis,,Kedaluwarsa,-35.0,data simulasi
+B00133,P007,2026-10-08 08:34:44,120.0,2850,2027-06-17,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,198.0,data simulasi
+B00134,P016,2026-10-08 07:00:07,120.0,450,2028-03-12,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,467.0,data simulasi
+B00135,P019,2026-10-08 07:36:02,48.0,3800,2027-06-20,Sales distributor,0.0,habis,,Aman,201.0,data simulasi
+B00136,P006,2026-10-09 07:59:50,160.0,3000,2027-06-20,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,201.0,data simulasi
+B00137,P008,2026-10-09 08:36:08,80.0,2950,2027-05-07,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,157.0,data simulasi
+B00138,P022,2026-10-09 07:39:48,100.0,1750,2027-09-04,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,277.0,data simulasi
+B00139,P029,2026-10-10 07:13:15,10.0,4100,2026-10-15,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-10-24,Kedaluwarsa,-47.0,data simulasi
+B00140,P031,2026-10-10 07:04:44,120.0,900,,Belanja sendiri (grosir/pasar),23.0,aktif,,Belum dicatat,,data simulasi
+B00141,P020,2026-10-11 08:14:47,120.0,900,2027-09-08,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,281.0,data simulasi
+B00142,P011,2026-10-12 08:29:02,48.0,18100,2027-09-27,Sales distributor,0.0,habis,,Aman,300.0,data simulasi
+B00143,P003,2026-10-12 07:49:58,15.0,27950,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00144,P030,2026-10-12 08:17:56,24.0,3700,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00145,P004,2026-10-12 07:08:47,20.0,11800,2027-06-06,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,187.0,data simulasi
+B00146,P012,2026-10-12 07:12:06,36.0,15400,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00147,P010,2026-10-14 08:46:22,24.0,4700,2027-05-20,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,170.0,data simulasi
+B00148,P029,2026-10-15 07:02:30,10.0,3950,2026-10-20,Sales distributor,0.0,diretur,2026-10-29,Kedaluwarsa,-42.0,data simulasi
+B00149,P002,2026-10-15 08:57:25,40.0,16950,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00150,P003,2026-10-15 07:02:49,15.0,26250,2026-11-03,Sales distributor,0.0,habis,,Kedaluwarsa,-28.0,data simulasi
+B00151,P017,2026-10-15 07:53:52,120.0,450,2027-09-29,Sales distributor,0.0,habis,,Aman,302.0,data simulasi
+B00152,P023,2026-10-15 07:23:04,12.0,6750,2028-03-29,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,484.0,data simulasi
+B00153,P036,2026-10-15 08:18:39,120.0,800,2028-09-05,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,644.0,data simulasi
+B00154,P032,2026-10-16 07:37:58,12.0,8700,2029-11-09,Belanja sendiri (grosir/pasar),3.0,aktif,,Aman,1074.0,data simulasi
+B00155,P001,2026-10-17 07:52:17,100.0,12850,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00156,P033,2026-10-18 07:53:21,12.0,3550,,Belanja sendiri (grosir/pasar),1.0,aktif,,Belum dicatat,,data simulasi
+B00157,P029,2026-10-19 07:24:07,10.0,4100,2026-10-23,Sales distributor,0.0,diretur,2026-10-26,Kedaluwarsa,-39.0,data simulasi
+B00158,P003,2026-10-19 07:32:10,15.0,27300,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00159,P021,2026-10-19 08:15:42,240.0,1300,2027-09-23,Sales distributor,0.0,habis,,Aman,296.0,data simulasi
+B00160,P009,2026-10-19 07:24:27,48.0,3250,2027-05-21,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,171.0,data simulasi
+B00161,P014,2026-10-19 07:53:12,60.0,900,2027-09-01,Sales distributor,0.0,habis,,Aman,274.0,data simulasi
+B00162,P018,2026-10-20 07:38:39,120.0,2850,2028-03-19,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,474.0,data simulasi
+B00163,P003,2026-10-21 07:10:42,15.0,26950,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00164,P024,2026-10-21 07:19:44,12.0,11400,2027-10-22,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,325.0,data simulasi
+B00165,P035,2026-10-22 08:33:14,24.0,4250,2029-11-19,Sales distributor,5.0,aktif,,Aman,1084.0,data simulasi
+B00166,P006,2026-10-22 08:48:34,200.0,3100,2027-05-25,Sales distributor,0.0,habis,,Aman,175.0,data simulasi
+B00167,P029,2026-10-22 07:50:17,10.0,3950,2026-10-27,Sales distributor,0.0,dipisah,2026-10-31,Kedaluwarsa,-35.0,data simulasi
+B00168,P029,2026-10-25 08:43:11,10.0,4050,2026-10-30,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-11-01,Kedaluwarsa,-32.0,data simulasi
+B00169,P028,2026-10-26 08:31:16,40.0,1800,2027-06-29,Sales distributor,12.0,aktif,,Aman,210.0,data simulasi
+B00170,P005,2026-10-26 08:18:48,20.0,2500,2028-08-14,Sales distributor,0.0,habis,,Aman,622.0,data simulasi
+B00171,P007,2026-10-26 08:16:03,120.0,3000,2027-07-13,Belanja sendiri (grosir/pasar),3.0,aktif,,Aman,224.0,data simulasi
+B00172,P008,2026-10-26 08:43:05,80.0,2900,2027-05-26,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,176.0,data simulasi
+B00173,P037,2026-10-26 07:00:55,12.0,4100,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00174,P003,2026-10-27 07:50:28,15.0,26350,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00175,P030,2026-10-27 08:16:59,24.0,3850,2029-07-10,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,952.0,data simulasi
+B00176,P012,2026-10-28 08:12:24,36.0,14650,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00177,P029,2026-10-28 08:45:52,10.0,4150,2026-11-02,Belanja sendiri (grosir/pasar),0.0,habis,,Kedaluwarsa,-29.0,data simulasi
+B00178,P002,2026-10-29 07:51:50,50.0,16450,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00179,P010,2026-10-29 08:03:59,24.0,4900,2027-06-23,Sales distributor,4.0,aktif,,Aman,204.0,data simulasi
+B00180,P011,2026-10-29 07:00:44,48.0,17700,2027-10-29,Sales distributor,0.0,habis,,Aman,332.0,data simulasi
+B00181,P019,2026-10-29 07:34:02,48.0,3750,2027-08-06,Sales distributor,0.0,habis,,Aman,248.0,data simulasi
+B00182,P004,2026-10-29 07:47:25,20.0,11550,2027-06-04,Sales distributor,0.0,habis,,Aman,185.0,data simulasi
+B00183,P015,2026-10-31 08:06:05,120.0,450,2028-03-14,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,469.0,data simulasi
+B00184,P029,2026-10-31 08:55:16,10.0,3950,2026-11-05,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-11-07,Kedaluwarsa,-26.0,data simulasi
+B00185,P014,2026-11-01 07:31:35,60.0,900,2027-11-10,Belanja sendiri (grosir/pasar),8.0,aktif,,Aman,344.0,data simulasi
+B00186,P027,2026-11-02 08:48:21,48.0,2050,2027-09-15,Sales distributor,8.0,aktif,,Aman,288.0,data simulasi
+B00187,P003,2026-11-02 07:05:33,15.0,27800,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00188,P034,2026-11-02 07:39:49,120.0,1100,2028-09-20,Sales distributor,0.0,habis,,Aman,659.0,data simulasi
+B00189,P001,2026-11-02 07:58:04,100.0,12550,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00190,P018,2026-11-02 07:33:43,120.0,2900,2028-03-25,Sales distributor,0.0,habis,,Aman,480.0,data simulasi
+B00191,P025,2026-11-02 08:15:58,120.0,1300,2027-06-25,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,206.0,data simulasi
+B00192,P023,2026-11-04 07:32:47,12.0,6500,2028-04-05,Belanja sendiri (grosir/pasar),2.0,aktif,,Aman,491.0,data simulasi
+B00193,P040,2026-11-04 08:10:20,20.0,850,,Belanja sendiri (grosir/pasar),14.0,aktif,,Belum dicatat,,data simulasi
+B00194,P029,2026-11-05 07:45:01,10.0,4150,2026-11-10,Sales distributor,0.0,habis,,Kedaluwarsa,-21.0,data simulasi
+B00195,P003,2026-11-05 07:41:16,15.0,27000,2026-11-24,Sales distributor,0.0,habis,,Kedaluwarsa,-7.0,data simulasi
+B00196,P016,2026-11-05 07:24:49,120.0,450,2028-05-31,Sales distributor,40.0,aktif,,Aman,547.0,data simulasi
+B00197,P006,2026-11-05 07:00:23,160.0,2950,2027-06-11,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,192.0,data simulasi
+B00198,P024,2026-11-05 08:18:52,12.0,11700,2027-11-23,Sales distributor,4.0,aktif,,Aman,357.0,data simulasi
+B00199,P026,2026-11-05 08:31:54,12.0,9150,2027-08-13,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,255.0,data simulasi
+B00200,P002,2026-11-07 07:26:20,50.0,16200,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00201,P038,2026-11-08 07:49:45,50.0,1750,,Belanja sendiri (grosir/pasar),23.0,aktif,,Belum dicatat,,data simulasi
+B00202,P029,2026-11-09 07:38:38,10.0,4100,2026-11-14,Sales distributor,0.0,dipisah,2026-11-17,Kedaluwarsa,-17.0,data simulasi
+B00203,P037,2026-11-09 07:50:15,24.0,3900,,Sales distributor,12.0,aktif,,Belum dicatat,,data simulasi
+B00204,P003,2026-11-09 07:49:34,15.0,26950,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00205,P009,2026-11-09 07:15:48,48.0,3150,2027-07-23,Belanja sendiri (grosir/pasar),6.0,aktif,,Aman,234.0,data simulasi
+B00206,P032,2026-11-10 08:17:54,12.0,8450,2029-06-08,Belanja sendiri (grosir/pasar),3.0,aktif,,Aman,920.0,data simulasi
+B00207,P005,2026-11-11 07:18:53,20.0,2550,2028-12-20,Belanja sendiri (grosir/pasar),7.0,aktif,,Aman,750.0,data simulasi
+B00208,P007,2026-11-11 08:22:41,120.0,2850,2027-06-21,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,202.0,data simulasi
+B00209,P008,2026-11-12 07:14:31,80.0,2850,2027-06-17,Sales distributor,0.0,habis,,Aman,198.0,data simulasi
+B00210,P010,2026-11-12 08:45:50,24.0,4700,2027-06-05,Sales distributor,0.0,habis,,Aman,186.0,data simulasi
+B00211,P013,2026-11-12 07:26:12,24.0,9250,2028-06-28,Sales distributor,2.0,aktif,,Aman,575.0,data simulasi
+B00212,P019,2026-11-12 07:54:04,48.0,3700,2027-08-12,Sales distributor,15.0,aktif,,Aman,254.0,data simulasi
+B00213,P015,2026-11-12 07:15:31,120.0,450,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00214,P021,2026-11-12 08:23:16,240.0,1350,2027-10-21,Sales distributor,25.0,aktif,,Aman,324.0,data simulasi
+B00215,P022,2026-11-12 08:51:10,100.0,1700,,Sales distributor,54.0,aktif,,Belum dicatat,,data simulasi
+B00216,P029,2026-11-12 07:38:08,10.0,4000,2026-11-17,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-11-20,Kedaluwarsa,-14.0,data simulasi
+B00217,P028,2026-11-14 07:27:27,40.0,1800,2027-06-25,Belanja sendiri (grosir/pasar),4.0,aktif,,Aman,206.0,data simulasi
+B00218,P035,2026-11-14 07:16:54,24.0,4200,,Belanja sendiri (grosir/pasar),5.0,aktif,,Belum dicatat,,data simulasi
+B00219,P029,2026-11-15 07:59:04,10.0,4100,2026-11-20,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-11-22,Kedaluwarsa,-11.0,data simulasi
+B00220,P014,2026-11-16 07:08:49,120.0,850,2027-10-25,Sales distributor,41.0,aktif,,Aman,328.0,data simulasi
+B00221,P001,2026-11-16 08:34:27,100.0,12300,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00222,P003,2026-11-16 08:55:23,15.0,27500,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00223,P011,2026-11-16 07:42:47,36.0,17550,2027-10-31,Sales distributor,3.0,aktif,,Aman,334.0,data simulasi
+B00224,P020,2026-11-16 07:42:51,120.0,900,2027-12-01,Sales distributor,94.0,aktif,,Aman,365.0,data simulasi
+B00225,P018,2026-11-16 07:56:36,120.0,2900,2028-03-26,Sales distributor,0.0,habis,,Aman,481.0,data simulasi
+B00226,P027,2026-11-16 07:56:59,48.0,2050,2027-08-29,Belanja sendiri (grosir/pasar),0.0,habis,,Aman,271.0,data simulasi
+B00227,P003,2026-11-18 08:45:56,15.0,26650,,Belanja sendiri (grosir/pasar),0.0,habis,,Belum dicatat,,data simulasi
+B00228,P006,2026-11-18 08:24:45,160.0,2950,2027-07-16,Belanja sendiri (grosir/pasar),31.0,aktif,,Aman,227.0,data simulasi
+B00229,P031,2026-11-18 07:14:20,120.0,900,2028-09-12,Belanja sendiri (grosir/pasar),79.0,aktif,,Aman,651.0,data simulasi
+B00230,P002,2026-11-19 08:44:18,50.0,16550,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00231,P029,2026-11-19 08:53:36,10.0,4150,2026-11-23,Sales distributor,0.0,dipisah,2026-11-29,Kedaluwarsa,-8.0,data simulasi
+B00232,P004,2026-11-19 08:48:36,20.0,11600,2027-07-24,Belanja sendiri (grosir/pasar),14.0,aktif,,Aman,235.0,data simulasi
+B00233,P012,2026-11-19 08:03:35,36.0,14700,,Sales distributor,0.0,habis,,Belum dicatat,,data simulasi
+B00234,P030,2026-11-19 08:28:17,24.0,3700,2029-12-06,Belanja sendiri (grosir/pasar),2.0,aktif,,Aman,1101.0,data simulasi
+B00235,P029,2026-11-21 08:21:46,10.0,4150,2026-11-26,Belanja sendiri (grosir/pasar),0.0,dipisah,2026-11-27,Kedaluwarsa,-5.0,data simulasi
+B00236,P026,2026-11-22 08:49:08,12.0,9300,2027-09-22,Belanja sendiri (grosir/pasar),5.0,aktif,,Aman,295.0,data simulasi
+B00237,P017,2026-11-23 08:12:35,120.0,450,2027-12-23,Sales distributor,104.0,aktif,,Aman,387.0,data simulasi
+B00238,P003,2026-11-24 07:36:20,15.0,27100,2026-12-13,Belanja sendiri (grosir/pasar),0.0,habis,,Hampir kedaluwarsa,12.0,data simulasi
+B00239,P010,2026-11-24 08:58:03,24.0,4750,2027-06-22,Belanja sendiri (grosir/pasar),11.0,aktif,,Aman,203.0,data simulasi
+B00240,P036,2026-11-24 08:18:53,120.0,800,2028-09-14,Belanja sendiri (grosir/pasar),120.0,aktif,,Aman,653.0,data simulasi
+B00241,P015,2026-11-25 07:27:26,120.0,450,2028-06-03,Belanja sendiri (grosir/pasar),94.0,aktif,,Aman,550.0,data simulasi
+B00242,P029,2026-11-26 08:15:43,10.0,4150,2026-12-01,Sales distributor,4.0,aktif,,Hampir kedaluwarsa,0.0,data simulasi
+B00243,P039,2026-11-26 08:09:13,24.0,3100,2029-12-20,Sales distributor,24.0,aktif,,Aman,1115.0,data simulasi
+B00244,P008,2026-11-26 07:53:18,80.0,2900,2027-07-13,Belanja sendiri (grosir/pasar),61.0,aktif,,Aman,224.0,data simulasi
+B00245,P019,2026-11-26 07:35:40,48.0,3750,2027-08-10,Sales distributor,33.0,aktif,,Aman,252.0,data simulasi
+B00246,P033,2026-11-26 07:14:33,12.0,3550,,Sales distributor,12.0,aktif,,Belum dicatat,,data simulasi
+B00247,P034,2026-11-26 07:20:47,120.0,1100,,Sales distributor,120.0,aktif,,Belum dicatat,,data simulasi
+B00248,P009,2026-11-27 08:05:14,48.0,3200,2027-07-01,Belanja sendiri (grosir/pasar),41.0,aktif,,Aman,212.0,data simulasi
+B00249,P007,2026-11-29 08:16:03,120.0,2800,2027-08-02,Belanja sendiri (grosir/pasar),120.0,aktif,,Aman,244.0,data simulasi
+B00250,P025,2026-11-29 07:43:41,120.0,1300,2027-09-17,Belanja sendiri (grosir/pasar),120.0,aktif,,Aman,290.0,data simulasi
+B00251,P002,2026-11-30 07:21:14,50.0,16900,,Sales distributor,44.0,aktif,,Belum dicatat,,data simulasi
+B00252,P003,2026-11-30 08:56:26,15.0,27400,,Sales distributor,5.75,aktif,,Belum dicatat,,data simulasi
+B00253,P029,2026-11-30 08:58:31,10.0,4050,2026-12-05,Sales distributor,10.0,aktif,,Hampir kedaluwarsa,4.0,data simulasi
+B00254,P001,2026-11-30 07:02:28,100.0,12900,,Sales distributor,93.5,aktif,,Belum dicatat,,data simulasi
+B00255,P006,2026-11-30 07:08:20,160.0,3000,2027-06-24,Sales distributor,144.0,aktif,,Aman,205.0,data simulasi
+B00256,P012,2026-11-30 08:14:56,36.0,14700,,Sales distributor,35.0,aktif,,Belum dicatat,,data simulasi
+B00257,P013,2026-11-30 07:09:17,24.0,9850,2028-06-20,Sales distributor,23.0,aktif,,Aman,567.0,data simulasi
+B00258,P018,2026-11-30 08:00:58,120.0,2800,,Belanja sendiri (grosir/pasar),120.0,aktif,,Belum dicatat,,data simulasi
+B00259,P023,2026-11-30 08:45:06,12.0,6600,2028-07-14,Belanja sendiri (grosir/pasar),12.0,aktif,,Aman,591.0,data simulasi
+B00260,P025,2026-11-30 21:00:00,15.0,1300,2026-11-27,Sales distributor,15.0,aktif,,Kedaluwarsa,-4.0,data simulasi
+B00261,P019,2026-11-30 21:00:00,10.0,3700,2026-12-13,Sales distributor,10.0,aktif,,Hampir kedaluwarsa,12.0,data simulasi
+B00262,P026,2026-11-30 21:00:00,6.0,9350,2026-12-26,Sales distributor,6.0,aktif,,Hampir kedaluwarsa,25.0,data simulasi

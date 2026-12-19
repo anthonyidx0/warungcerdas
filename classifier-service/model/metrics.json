@@ -1,0 +1,41 @@
+{
+  "pilihan": {
+    "vektor": "char+word",
+    "model": "LogReg",
+    "parameter": 100.0
+  },
+  "val_terbaik": {
+    "kategori": 0.9891773732682825,
+    "satuan": 0.9145493672811188
+  },
+  "ambang_yakin": 0.47,
+  "test": {
+    "kategori": {
+      "macro_f1": 0.9867202615060463,
+      "akurasi": 0.9870801033591732
+    },
+    "satuan": {
+      "macro_f1": 0.9193186419643953,
+      "akurasi": 0.8837209302325582
+    },
+    "yakin": {
+      "cakupan": 0.9715762273901809,
+      "benar_saat_yakin": 0.8803191489361702,
+      "benar_keduanya_semua": 0.8733850129198967
+    }
+  },
+  "uji_nama_baru": {
+    "jumlah": 55,
+    "kategori": 1.0,
+    "satuan": 0.9636363636363636,
+    "keduanya": 0.9636363636363636,
+    "cakupan_yakin": 0.9818181818181818,
+    "benar_saat_yakin": 0.9629629629629629
+  },
+  "jumlah": {
+    "train": 2086,
+    "val": 383,
+    "test": 387,
+    "tambahan": 350
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-hp/
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store

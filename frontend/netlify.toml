@@ -1,0 +1,6 @@
+# Hosting statis (Netlify). Alamat memakai hash (#/produk), jadi tidak perlu aturan pengalihan.
+[build]
+  command = "npm run build"
+  publish = "dist"
+[build.environment]
+  NODE_VERSION = "22"

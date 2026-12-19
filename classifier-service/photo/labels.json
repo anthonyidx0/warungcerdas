@@ -1,0 +1,191 @@
+{
+ "_catatan": "display = nama yang ditampilkan; catalog = nama produk di katalog Toko Dede bila ada (null = belum ada di katalog, user bisa menambah). Beberapa kelas boleh menunjuk produk katalog yang sama.",
+ "abc_kecap_manis": {
+  "display": "ABC Kecap Manis",
+  "catalog": "ABC Kecap Manis"
+ },
+ "abc_sambal_extra_pedas": {
+  "display": "ABC Sambal Extra Pedas",
+  "catalog": "ABC Sambal Extra Pedas"
+ },
+ "abc_sambal_terasi": {
+  "display": "ABC Sambal Terasi Sachet",
+  "catalog": "Saus Sambal Sachet"
+ },
+ "abc_sambal_asli": {
+  "display": "ABC Sambal Asli",
+  "catalog": "ABC Sambal Asli"
+ },
+ "aqua_air_mineral": {
+  "display": "Aqua Botol 600ml",
+  "catalog": "Aqua Botol 600ml"
+ },
+ "bango_kecap_manis_botol": {
+  "display": "Kecap Manis Bango 220ml",
+  "catalog": "Kecap Manis Bango 220ml"
+ },
+ "bango_kecap_manis_sachet": {
+  "display": "Kecap Manis Bango Sachet",
+  "catalog": "Kecap Manis Sachet"
+ },
+ "beng_beng_original": {
+  "display": "Beng-Beng",
+  "catalog": "Beng-Beng"
+ },
+ "bimoli_minyak_goreng": {
+  "display": "Bimoli Minyak Goreng",
+  "catalog": "Minyak Goreng Kemasan 1L"
+ },
+ "daun_garam_meja": {
+  "display": "Garam Meja Daun",
+  "catalog": "Garam Halus 250g"
+ },
+ "energen_cokelat": {
+  "display": "Energen Cokelat",
+  "catalog": "Energen Cokelat"
+ },
+ "garuda_kacang_atom": {
+  "display": "Garuda Kacang Atom",
+  "catalog": "Kacang Atom 25g"
+ },
+ "good_day_cappuccino": {
+  "display": "Good Day Cappuccino",
+  "catalog": "Kopi Good Day Cappuccino Sachet"
+ },
+ "indocafe_coffeemix": {
+  "display": "Indocafe Coffeemix",
+  "catalog": "Indocafe Coffeemix"
+ },
+ "indomie_ayam_spesial": {
+  "display": "Indomie Ayam Spesial",
+  "catalog": "Indomie Ayam Spesial"
+ },
+ "indomie_goreng": {
+  "display": "Indomie Mi Goreng",
+  "catalog": "Indomie Mi Goreng 85g"
+ },
+ "indomie_soto_mie": {
+  "display": "Indomie Soto Mie",
+  "catalog": "Indomie Rasa Soto Mie 70g"
+ },
+ "kara_santan_kelapa": {
+  "display": "Kara Santan Kelapa",
+  "catalog": "Kara Santan Kelapa"
+ },
+ "korek_api_gas": {
+  "display": "Korek Api Gas",
+  "catalog": "Korek Api Gas"
+ },
+ "kunci_biru_tepung_terigu": {
+  "display": "Kunci Biru Tepung Terigu",
+  "catalog": "Kunci Biru Tepung Terigu"
+ },
+ "le_minerale_air_mineral": {
+  "display": "Le Minerale Botol 600ml",
+  "catalog": "Le Minerale Botol 600ml"
+ },
+ "lifebuoy_sampo_sachet": {
+  "display": "Lifebuoy Sampo",
+  "catalog": "Shampo Sachet"
+ },
+ "lifebuoy_total_10": {
+  "display": "Lifebuoy Total 10",
+  "catalog": "Sabun Mandi Lifebuoy 70g"
+ },
+ "luwak_white_koffie": {
+  "display": "Luwak White Koffie",
+  "catalog": "Luwak White Koffie"
+ },
+ "masako_ayam": {
+  "display": "Masako Ayam",
+  "catalog": "Masako Ayam Sachet"
+ },
+ "mie_sedaap_goreng": {
+  "display": "Mie Sedaap Goreng",
+  "catalog": "Mie Sedaap Goreng 90g"
+ },
+ "mie_sedaap_kari_spesial": {
+  "display": "Mie Sedaap Kari Spesial",
+  "catalog": "Mie Sedaap Kari Spesial"
+ },
+ "molto_pewangi": {
+  "display": "Molto Pewangi",
+  "catalog": "Pewangi Molto Sachet"
+ },
+ "nabati_richoco": {
+  "display": "Nabati Richoco",
+  "catalog": "Nabati Richoco"
+ },
+ "nutrisari_jeruk_manis": {
+  "display": "NutriSari Jeruk Manis",
+  "catalog": "Minuman Serbuk Jeruk Sachet"
+ },
+ "oreo_original": {
+  "display": "Oreo Original",
+  "catalog": "Oreo Original"
+ },
+ "pepsodent_pencegah_gigi_berlubang": {
+  "display": "Pepsodent Pencegah Gigi Berlubang",
+  "catalog": "Pasta Gigi Pepsodent 75g"
+ },
+ "pop_mie_ayam": {
+  "display": "Pop Mie Ayam",
+  "catalog": "Pop Mie Ayam"
+ },
+ "pop_mie_soto": {
+  "display": "Pop Mie Soto",
+  "catalog": "Pop Mie Soto"
+ },
+ "roma_kelapa": {
+  "display": "Roma Biskuit Kelapa",
+  "catalog": "Biskuit Roma Kelapa"
+ },
+ "royco_sapi": {
+  "display": "Royco Sapi",
+  "catalog": "Royco Sapi Sachet"
+ },
+ "sarimi_isi_2_ayam_kecap": {
+  "display": "Sarimi Isi 2 Ayam Kecap",
+  "catalog": "Sarimi Isi 2 Ayam Kecap"
+ },
+ "sariwangi_teh_asli": {
+  "display": "Sariwangi Teh Asli",
+  "catalog": "Teh Celup Sariwangi isi 25"
+ },
+ "sari_roti_roti_isi_cokelat": {
+  "display": "Sari Roti Isi Cokelat",
+  "catalog": "Roti Isi Cokelat"
+ },
+ "segitiga_biru_tepung_terigu": {
+  "display": "Segitiga Biru Tepung Terigu",
+  "catalog": "Tepung Terigu Segitiga Biru 1kg"
+ },
+ "supermi_ayam_bawang": {
+  "display": "Supermi Ayam Bawang",
+  "catalog": "Supermi Ayam Bawang"
+ },
+ "tango_wafer_cokelat": {
+  "display": "Tango Wafer Cokelat",
+  "catalog": "Wafer Tango Kecil"
+ },
+ "tango_wafer_vanilla": {
+  "display": "Tango Wafer Vanilla",
+  "catalog": "Wafer Tango Kecil"
+ },
+ "teh_botol_sosro_original": {
+  "display": "Teh Botol Sosro",
+  "catalog": "Teh Botol 350ml"
+ },
+ "tropical_minyak_goreng": {
+  "display": "Tropical Minyak Goreng",
+  "catalog": "Minyak Goreng Kemasan 1L"
+ },
+ "ultra_milk_cokelat": {
+  "display": "Ultra Milk Cokelat",
+  "catalog": "Ultra Milk UHT Cokelat 200ml"
+ },
+ "ultra_milk_stroberi": {
+  "display": "Ultra Milk Stroberi",
+  "catalog": "Ultra Milk Stroberi"
+ }
+}

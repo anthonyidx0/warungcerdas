@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+/*
+  Desain semi-formal, terang, palet hanya oranye kunyit dan hitam (plus putih/abu netral untuk latar dan garis):
+  - Oranye kunyit (brand): tombol aksi utama, menu aktif, penanda pilihan.
+  - Hitam (ink): teks dan judul. Tidak ada panel hitam besar.
+  - Status ditulis sebagai teks; warnanya hanya penguat.
+  Ritme jarak: 4, 8, 12, 16, 24 px. Sudut kecil (6-12 px), bayangan nyaris tidak ada.
+*/
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  /* Panel gelap splash dan login: tetap gelap di tema terang maupun gelap. */
+  --color-night: #111513;
+  --color-kunyit: #FFC21A;
+
+  /* Splash intro, pembuka aplikasi: Muncul -> Atap -> Terpal -> Renceng turun -> Angin 1 -> Angin 2 -> Siap. */
+  --animate-roof: roof-in 350ms cubic-bezier(0, 0, .2, 1) 100ms both;
+  --animate-terpal: terpal-in 500ms cubic-bezier(.34, 1.56, .64, 1) 470ms both;
+  --animate-renceng: renceng-in 550ms cubic-bezier(0, 0, .2, 1) 990ms both;
+  --animate-brand-text: brand-text-in 550ms cubic-bezier(0, 0, .2, 1) 990ms both;
+  --animate-sway: sway 2170ms 1590ms both;
+  --animate-progress: progress 3760ms linear both;
+  --animate-dissolve: dissolve 350ms cubic-bezier(0, 0, .2, 1) forwards;
+  /* Login brand panel: the renceng catch one gust of wind, and the text rises in one item at a time. */
+  --animate-breeze: sway 2170ms 300ms both;
+  --animate-enter: enter 600ms cubic-bezier(.2, .8, .2, 1) both;
+  @keyframes enter { from { transform: translateY(14px); opacity: 0; } }
+  @keyframes roof-in { from { transform: scaleX(.02); opacity: 0; } }
+  @keyframes terpal-in { from { transform: translateY(-26px); opacity: 0; } }
+  @keyframes renceng-in { from { clip-path: inset(0 0 calc(100% - 1px) 0); opacity: 0; } to { clip-path: inset(0); } }
+  @keyframes brand-text-in { from { transform: translateY(12px); opacity: 0; } }
+  @keyframes sway {
+    0% { rotate: 0deg; animation-timing-function: ease-in-out; }
+    35% { rotate: var(--a1); animation-timing-function: ease-in-out; }
+    72% { rotate: var(--a2); animation-timing-function: ease-in-out; }
+    100% { rotate: var(--a3); }
+  }
+  @keyframes progress {
+    0%, 2.7% { transform: scaleX(.008); }
+    12% { transform: scaleX(.1); }
+    25.8% { transform: scaleX(.217); }
+    41% { transform: scaleX(.367); }
+    62.2% { transform: scaleX(.55); }
+    83.8% { transform: scaleX(.75); }
+    100% { transform: scaleX(1); }
+  }
+  @keyframes dissolve { to { opacity: 0; } }
+
+  --color-canvas: #F7F6F2;
+  --color-surface: #FFFFFF;
+  --color-sunken: #ECEAE6;
+  --color-ink: #111111;
+  --color-ink-2: #3E3E3E;
+  --color-ink-3: #666666;
+  --color-hairline: #E6E3DE;
+  --color-line: #CFCBC4;
+
+  --color-brand: #FFC21A;
+  --color-brand-press: #F0AE00;
+  --color-brand-dark: #8A5A00;
+  --color-brand-soft: #FFF3D1;
+  --color-on-brand: #111111;
+
+  --color-warn-bg: #FFF3D1;
+  --color-warn: #7A4F00;
+  --color-danger-bg: #FFE3BD;
+  --color-danger: #111111;
+  --color-danger-line: #111111;
+
+  --shadow-card: 0 1px 2px rgb(17 17 17 / 0.05);
+  --shadow-float: 0 8px 24px -6px rgb(17 17 17 / 0.3);
+
+  --animate-sheet: sheet-up 300ms cubic-bezier(.2, .8, .2, 1);
+  --animate-rise: rise 260ms cubic-bezier(.2, .8, .2, 1);
+  --animate-page: page-in 260ms cubic-bezier(.2, .8, .2, 1);
+  --animate-shake: shake 240ms ease-in-out;
+  --animate-slide: slide 1.4s ease-in-out infinite;
+  --animate-pop: pop 380ms cubic-bezier(.2, 1.4, .4, 1);
+  @keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+  @keyframes sheet-up { from { transform: translateY(100%); } }
+  @keyframes rise { from { transform: translateY(14px); opacity: 0; } }
+  @keyframes pop { from { transform: scale(0.4); opacity: 0; } }
+  @keyframes shake { 25%, 75% { transform: translateX(-6px); } 50% { transform: translateX(6px); } }
+}
+
+/* Tema gelap: hanya mengganti nilai token, kelas di komponen tidak berubah. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-canvas: #121212;
+  --color-surface: #1C1C1C;
+  --color-sunken: #272727;
+  --color-ink: #F2F2F2;
+  --color-ink-2: #CFCFCF;
+  --color-ink-3: #9C9C9C;
+  --color-hairline: #2D2D2D;
+  --color-line: #444444;
+  --color-brand-dark: #FFC21A;
+  --color-brand-soft: #33290F;
+  --color-warn-bg: #33290F;
+  --color-warn: #FFD066;
+  --color-danger-bg: #3B2A10;
+  --color-danger: #F2F2F2;
+  --color-danger-line: #F2F2F2;
+  --shadow-float: 0 8px 24px -6px rgb(0 0 0 / 0.6);
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; }
+
+@layer base {
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}
+
+@media (min-width: 1024px) {
+  body { font-size: 15px; }
+}
+
+/* Umpan balik tekan: lingkaran putar pada tombol/tautan yang baru ditekan (lihat lib/clickFeedback.js).
+   Tombol biasa: isi disembunyikan dan lingkaran di tengah. Baris daftar (data-ring="end"): isi tetap tampak
+   redup dan lingkaran menggantikan panah di kanan. */
+[data-loading] {
+  position: relative;
+  pointer-events: none;
+}
+[data-loading]:not([data-ring]),
+[data-loading]:not([data-ring]) * {
+  color: transparent !important;
+}
+[data-loading]:not([data-ring]) > * {
+  visibility: hidden;
+}
+[data-loading][data-ring="end"] > * {
+  opacity: 0.45;
+}
+[data-loading][data-ring="end"] > :not(.flex-1) {
+  visibility: hidden;
+}
+[data-loading]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 1.15rem;
+  height: 1.15rem;
+  border: 2.5px solid var(--ring-color, currentColor);
+  border-right-color: transparent;
+  border-radius: 9999px;
+  animation: ring-spin 0.6s linear infinite;
+}
+[data-loading][data-ring="end"]::after {
+  inset: 0 1.1rem 0 auto;
+  margin: auto 0;
+  border-color: var(--color-ink);
+  border-right-color: transparent;
+}
+
+/* Perpindahan halaman: isi baru muncul perlahan dari bawah. */
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+@keyframes ring-spin {
+  to { transform: rotate(360deg); }
+}
+
+:root[data-motion="reduced"] *,
+:root[data-motion="reduced"] *::before,
+:root[data-motion="reduced"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

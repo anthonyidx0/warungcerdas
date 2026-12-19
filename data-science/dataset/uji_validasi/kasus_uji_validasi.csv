@@ -1,0 +1,20 @@
+id_uji,fitur,aksi,input,hasil_diharapkan,sumber_data
+UV-01,Katalog,tambah produk,nama=Gula Merah 1kg; satuan=bungkus; harga_jual=12000,diterima & tersimpan,data simulasi
+UV-02,Katalog,tambah produk,nama=(kosong); satuan=pcs; harga_jual=5000,ditolak: nama wajib diisi,data simulasi
+UV-03,Katalog,tambah produk,nama=Sabun Batang; satuan=pcs; harga_jual=(kosong),ditolak: harga wajib diisi,data simulasi
+UV-04,Katalog,tambah produk,nama=Teh Gelas; satuan=pcs; harga_jual=-1000,ditolak: harga tidak boleh negatif,data simulasi
+UV-05,Barang masuk,catat batch,P006; jumlah=40; exp=2027-06-30,"stok +40, batch baru status Aman",data simulasi
+UV-06,Barang masuk,catat batch,P006; jumlah=40; exp=2027-03-15,batch kedua tersimpan terpisah,data simulasi
+UV-07,Barang masuk,catat batch,P006; jumlah=40; exp=(kosong),"tersimpan, status 'Belum dicatat'",data simulasi
+UV-08,Barang masuk,catat batch,P006; jumlah=0; exp=2027-06-30,ditolak: jumlah harus > 0,data simulasi
+UV-09,Barang masuk,catat batch,P006; jumlah=10; exp=2026-11-01,tersimpan dengan peringatan EXP sudah lewat,data simulasi
+UV-10,Kasir,simpan transaksi,2 x Rp5.000 + 1 x Rp12.500 + 3 x Rp3.000,"total Rp31.500, tersimpan satu kali",data simulasi
+UV-11,Kasir,simpan transaksi,keranjang kosong,ditolak: keranjang kosong,data simulasi
+UV-12,Kasir,simpan transaksi,P029 qty=50 (melebihi stok),peringatan stok kurang: lanjut (koreksi) / batal,data simulasi
+UV-13,Kasir,klik simpan dua kali,transaksi UV-10 diklik ganda,hanya 1 transaksi tersimpan,data simulasi
+UV-14,EXP,status,exp = tanggal acuan + 45 hari,Aman,data simulasi
+UV-15,EXP,status,exp = tanggal acuan + 30 hari,Hampir kedaluwarsa,data simulasi
+UV-16,EXP,status,exp = tanggal acuan - 1 hari,Kedaluwarsa,data simulasi
+UV-17,EXP,status,exp kosong,Belum dicatat,data simulasi
+UV-18,Saran AI,tambah produk,nama=(kosong),ditolak sebelum memanggil model,data simulasi
+UV-19,Saran AI,tambah produk,nama=Indomie Goreng; layanan model mati,"pesan gagal, pengisian manual tetap bisa",data simulasi

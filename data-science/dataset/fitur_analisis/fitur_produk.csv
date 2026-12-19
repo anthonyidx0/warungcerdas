@@ -1,0 +1,41 @@
+product_id,nama_produk,kategori,satuan,harga_beli,harga_jual,is_favorit,total_terjual,omzet,laba_kotor_est,frekuensi_transaksi,rata2_terjual_harian,rata2_terjual_harian_30h,margin_per_unit,margin_pct,stok_layak_jual,stok_minimum,status_stok,hari_cakupan_stok,jumlah_batch_berisiko,nilai_stok_berisiko_rp,qty_dipisah_diretur,nilai_dipisah_diretur_rp,peringkat_omzet,sumber_data
+P001,Beras Medium,Bahan Pokok,kg,12500,14000,1,673.75,9432500,1010625.0,390,7.4,7.18,1500,10.7,93.5,10,Aman,13.0,0,0.0,0.0,0.0,2,data simulasi
+P002,Gula Pasir,Bahan Pokok,kg,16500,18000,1,424.0,7632000,636000.0,229,4.66,4.75,1500,8.3,44.0,5,Aman,9.3,0,0.0,0.0,0.0,3,data simulasi
+P003,Telur Ayam,Bahan Pokok,kg,27000,30000,1,356.25,10687500,1068750.0,241,3.91,3.32,3000,10.0,5.75,3,Aman,1.7,0,0.0,0.0,0.0,1,data simulasi
+P004,Tepung Terigu Segitiga Biru 1kg,Bahan Pokok,bungkus,11500,13000,0,102.0,1326000,153000.0,74,1.12,0.8,1500,11.5,14.0,3,Aman,17.5,0,0.0,0.0,0.0,12,data simulasi
+P005,Garam Halus 250g,Bahan Pokok,bungkus,2500,3500,0,83.0,290500,83000.0,73,0.91,1.0,1000,28.6,7.0,5,Aman,7.0,0,0.0,0.0,0.0,34,data simulasi
+P006,Indomie Goreng,Mi & Makanan Instan,bungkus,3000,3500,1,1176.0,4116000,588000.0,536,12.92,13.03,500,14.3,175.0,20,Aman,13.4,0,0.0,0.0,0.0,5,data simulasi
+P007,Indomie Soto,Mi & Makanan Instan,bungkus,2900,3500,1,682.0,2387000,409200.0,351,7.49,6.7,600,17.1,123.0,15,Aman,18.4,0,0.0,0.0,0.0,8,data simulasi
+P008,Mie Sedaap Goreng,Mi & Makanan Instan,bungkus,2900,3500,0,475.0,1662500,285000.0,260,5.22,5.3,600,17.1,61.0,10,Aman,11.5,0,0.0,0.0,0.0,9,data simulasi
+P009,Sarimi Isi 2 Ayam Kecap,Mi & Makanan Instan,bungkus,3200,4000,0,224.0,896000,179200.0,142,2.46,2.3,800,20.0,47.0,5,Aman,20.4,0,0.0,0.0,0.0,15,data simulasi
+P010,Pop Mie Ayam,Mi & Makanan Instan,pcs,4800,6000,0,150.0,900000,180000.0,98,1.65,1.83,1200,20.0,15.0,5,Aman,8.2,0,0.0,0.0,0.0,14,data simulasi
+P011,Minyak Goreng Kemasan 1L,Minyak Goreng,pcs,17500,19000,1,246.0,4674000,369000.0,159,2.7,2.4,1500,7.9,3.0,5,Menipis,1.2,0,0.0,0.0,0.0,4,data simulasi
+P012,Minyak Goreng Curah,Minyak Goreng,liter,15000,17000,0,208.0,3536000,416000.0,184,2.29,2.47,2000,11.8,35.0,4,Aman,14.2,0,0.0,0.0,0.0,6,data simulasi
+P013,Kecap Manis Bango 220ml,Bumbu & Penyedap,botol,9500,11000,0,81.0,891000,121500.0,66,0.89,1.0,1500,13.6,25.0,3,Aman,25.0,0,0.0,0.0,0.0,16,data simulasi
+P014,Kecap Manis Sachet,Bumbu & Penyedap,sachet,900,1000,0,411.0,411000,41100.0,235,4.52,5.03,100,10.0,49.0,20,Aman,9.7,0,0.0,0.0,0.0,27,data simulasi
+P015,Masako Ayam Sachet,Bumbu & Penyedap,sachet,450,500,1,830.0,415000,41500.0,421,9.12,9.3,50,10.0,94.0,30,Aman,10.1,0,0.0,0.0,0.0,26,data simulasi
+P016,Royco Sapi Sachet,Bumbu & Penyedap,sachet,450,500,0,378.0,189000,18900.0,216,4.15,4.13,50,10.0,40.0,20,Aman,9.7,0,0.0,0.0,0.0,36,data simulasi
+P017,Saus Sambal Sachet,Bumbu & Penyedap,sachet,450,500,0,303.0,151500,15150.0,177,3.33,3.5,50,10.0,104.0,20,Aman,29.7,0,0.0,0.0,0.0,37,data simulasi
+P018,Air Mineral 600ml,Minuman,botol,2800,3500,1,778.0,2723000,544600.0,390,8.55,8.57,700,20.0,143.0,24,Aman,16.7,0,0.0,0.0,0.0,7,data simulasi
+P019,Teh Botol 350ml,Minuman,botol,3800,5000,0,272.0,1360000,326400.0,162,2.99,2.9,1200,24.0,58.0,12,Aman,20.0,1,37000.0,0.0,0.0,11,data simulasi
+P020,Minuman Serbuk Jeruk Sachet,Minuman,sachet,900,1000,0,306.0,306000,30600.0,187,3.36,3.5,100,10.0,94.0,20,Aman,26.9,0,0.0,0.0,0.0,32,data simulasi
+P021,Kopi Kapal Api Mix Sachet,Kopi & Teh,sachet,1300,1500,1,922.0,1383000,184400.0,449,10.13,10.77,200,13.3,51.0,30,Aman,4.7,0,0.0,0.0,0.0,10,data simulasi
+P022,Kopi Good Day Cappuccino Sachet,Kopi & Teh,sachet,1700,2000,0,286.0,572000,85800.0,177,3.14,3.17,300,15.0,54.0,20,Aman,17.0,0,0.0,0.0,0.0,23,data simulasi
+P023,Teh Celup Sariwangi isi 25,Kopi & Teh,pak,6500,7500,0,53.0,397500,53000.0,47,0.58,0.57,1000,13.3,14.0,3,Aman,24.6,0,0.0,0.0,0.0,28,data simulasi
+P024,Susu Kental Manis Kaleng 370g,Susu,kaleng,11500,13000,0,55.0,715000,82500.0,44,0.6,0.47,1500,11.5,4.0,3,Aman,8.5,0,0.0,0.0,0.0,19,data simulasi
+P025,Susu Kental Manis Sachet,Susu,sachet,1300,1500,0,398.0,597000,79600.0,222,4.37,4.27,200,13.3,138.0,20,Aman,32.3,1,19500.0,0.0,0.0,21,data simulasi
+P026,Biskuit Roma Kelapa,Makanan Ringan & Roti,bungkus,9000,10500,0,78.0,819000,117000.0,64,0.86,0.8,1500,14.3,11.0,3,Aman,13.8,1,56100.0,0.0,0.0,17,data simulasi
+P027,Wafer Tango Kecil,Makanan Ringan & Roti,bungkus,2000,2500,0,292.0,730000,146000.0,185,3.21,3.13,500,20.0,8.0,10,Menipis,2.6,0,0.0,0.0,0.0,18,data simulasi
+P028,Kacang Atom 25g,Makanan Ringan & Roti,bungkus,1800,2000,0,174.0,348000,34800.0,112,1.91,1.93,200,10.0,16.0,10,Aman,8.3,0,0.0,0.0,0.0,31,data simulasi
+P029,Roti Isi Cokelat,Makanan Ringan & Roti,bungkus,4000,5000,0,181.0,905000,181000.0,125,1.99,1.93,1000,20.0,14.0,4,Aman,7.3,2,57100.0,94.0,380200.0,13,data simulasi
+P030,Sabun Mandi Lifebuoy 70g,Perawatan Diri,pcs,3800,4500,0,132.0,594000,92400.0,101,1.45,1.43,700,15.6,6.0,6,Menipis,4.2,0,0.0,0.0,0.0,22,data simulasi
+P031,Shampo Sachet,Perawatan Diri,sachet,900,1000,0,298.0,298000,29800.0,186,3.27,3.07,100,10.0,102.0,20,Aman,33.2,0,0.0,0.0,0.0,33,data simulasi
+P032,Pasta Gigi Pepsodent 75g,Perawatan Diri,pcs,8500,10000,0,49.0,490000,73500.0,41,0.54,0.4,1500,15.0,6.0,3,Aman,15.0,0,0.0,0.0,0.0,25,data simulasi
+P033,Sikat Gigi,Perawatan Diri,pcs,3500,5000,0,29.0,145000,43500.0,27,0.32,0.27,1500,30.0,13.0,3,Aman,48.1,0,0.0,0.0,0.0,38,data simulasi
+P034,Deterjen Rinso Sachet,Kebersihan Rumah,sachet,1100,1500,0,402.0,603000,160800.0,217,4.42,4.43,400,26.7,121.0,20,Aman,27.3,0,0.0,0.0,0.0,20,data simulasi
+P035,Sabun Cuci Piring Sunlight Pouch 210ml,Kebersihan Rumah,pcs,4200,5000,0,99.0,495000,79200.0,75,1.09,1.0,800,16.0,10.0,4,Aman,10.0,0,0.0,0.0,0.0,24,data simulasi
+P036,Pewangi Molto Sachet,Kebersihan Rumah,sachet,800,1000,0,277.0,277000,55400.0,173,3.04,3.17,200,20.0,123.0,20,Aman,38.8,0,0.0,0.0,0.0,35,data simulasi
+P037,Obat Nyamuk Bakar,Lain-lain,pak,4000,5000,0,71.0,355000,71000.0,55,0.78,0.7,1000,20.0,12.0,3,Aman,17.1,0,0.0,0.0,0.0,30,data simulasi
+P038,Korek Api Gas,Lain-lain,pcs,1800,2500,0,147.0,367500,102900.0,105,1.62,1.47,700,28.0,23.0,10,Aman,15.6,0,0.0,0.0,0.0,29,data simulasi
+P039,Baterai AA,Lain-lain,pcs,3000,4000,0,31.0,124000,31000.0,27,0.34,0.4,1000,25.0,25.0,4,Aman,62.5,0,0.0,0.0,0.0,39,data simulasi
+P040,Lilin Batang,Lain-lain,pcs,800,1000,0,36.0,36000,7200.0,31,0.4,0.47,200,20.0,14.0,5,Aman,29.8,0,0.0,0.0,0.0,40,data simulasi

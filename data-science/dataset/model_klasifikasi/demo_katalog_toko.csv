@@ -1,0 +1,41 @@
+product_id,nama_produk,kategori,satuan,nama_normal,catatan
+P001,Beras Medium,Bahan Pokok,kg,beras medium,set demo katalog toko - jangan dipakai untuk metrik akhir
+P002,Gula Pasir,Bahan Pokok,kg,gula pasir,set demo katalog toko - jangan dipakai untuk metrik akhir
+P003,Telur Ayam,Bahan Pokok,kg,telur ayam,set demo katalog toko - jangan dipakai untuk metrik akhir
+P004,Tepung Terigu Segitiga Biru 1kg,Bahan Pokok,bungkus,tepung terigu segitiga biru 1kg,set demo katalog toko - jangan dipakai untuk metrik akhir
+P005,Garam Halus 250g,Bahan Pokok,bungkus,garam halus 250g,set demo katalog toko - jangan dipakai untuk metrik akhir
+P006,Indomie Goreng,Mi & Makanan Instan,bungkus,indomie goreng,set demo katalog toko - jangan dipakai untuk metrik akhir
+P007,Indomie Soto,Mi & Makanan Instan,bungkus,indomie soto,set demo katalog toko - jangan dipakai untuk metrik akhir
+P008,Mie Sedaap Goreng,Mi & Makanan Instan,bungkus,mie sedaap goreng,set demo katalog toko - jangan dipakai untuk metrik akhir
+P009,Sarimi Isi 2 Ayam Kecap,Mi & Makanan Instan,bungkus,sarimi isi 2 ayam kecap,set demo katalog toko - jangan dipakai untuk metrik akhir
+P010,Pop Mie Ayam,Mi & Makanan Instan,pcs,pop mie ayam,set demo katalog toko - jangan dipakai untuk metrik akhir
+P011,Minyak Goreng Kemasan 1L,Minyak Goreng,pcs,minyak goreng kemasan 1l,set demo katalog toko - jangan dipakai untuk metrik akhir
+P012,Minyak Goreng Curah,Minyak Goreng,liter,minyak goreng curah,set demo katalog toko - jangan dipakai untuk metrik akhir
+P013,Kecap Manis Bango 220ml,Bumbu & Penyedap,botol,kecap manis bango 220ml,set demo katalog toko - jangan dipakai untuk metrik akhir
+P014,Kecap Manis Sachet,Bumbu & Penyedap,sachet,kecap manis sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P015,Masako Ayam Sachet,Bumbu & Penyedap,sachet,masako ayam sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P016,Royco Sapi Sachet,Bumbu & Penyedap,sachet,royco sapi sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P017,Saus Sambal Sachet,Bumbu & Penyedap,sachet,saus sambal sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P018,Air Mineral 600ml,Minuman,botol,air mineral 600ml,set demo katalog toko - jangan dipakai untuk metrik akhir
+P019,Teh Botol 350ml,Minuman,botol,teh botol 350ml,set demo katalog toko - jangan dipakai untuk metrik akhir
+P020,Minuman Serbuk Jeruk Sachet,Minuman,sachet,minuman serbuk jeruk sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P021,Kopi Kapal Api Mix Sachet,Kopi & Teh,sachet,kopi kapal api mix sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P022,Kopi Good Day Cappuccino Sachet,Kopi & Teh,sachet,kopi good day cappuccino sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P023,Teh Celup Sariwangi isi 25,Kopi & Teh,pak,teh celup sariwangi isi 25,set demo katalog toko - jangan dipakai untuk metrik akhir
+P024,Susu Kental Manis Kaleng 370g,Susu,kaleng,susu kental manis kaleng 370g,set demo katalog toko - jangan dipakai untuk metrik akhir
+P025,Susu Kental Manis Sachet,Susu,sachet,susu kental manis sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P026,Biskuit Roma Kelapa,Makanan Ringan & Roti,bungkus,biskuit roma kelapa,set demo katalog toko - jangan dipakai untuk metrik akhir
+P027,Wafer Tango Kecil,Makanan Ringan & Roti,bungkus,wafer tango kecil,set demo katalog toko - jangan dipakai untuk metrik akhir
+P028,Kacang Atom 25g,Makanan Ringan & Roti,bungkus,kacang atom 25g,set demo katalog toko - jangan dipakai untuk metrik akhir
+P029,Roti Isi Cokelat,Makanan Ringan & Roti,bungkus,roti isi cokelat,set demo katalog toko - jangan dipakai untuk metrik akhir
+P030,Sabun Mandi Lifebuoy 70g,Perawatan Diri,pcs,sabun mandi lifebuoy 70g,set demo katalog toko - jangan dipakai untuk metrik akhir
+P031,Shampo Sachet,Perawatan Diri,sachet,shampo sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P032,Pasta Gigi Pepsodent 75g,Perawatan Diri,pcs,pasta gigi pepsodent 75g,set demo katalog toko - jangan dipakai untuk metrik akhir
+P033,Sikat Gigi,Perawatan Diri,pcs,sikat gigi,set demo katalog toko - jangan dipakai untuk metrik akhir
+P034,Deterjen Rinso Sachet,Kebersihan Rumah,sachet,deterjen rinso sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P035,Sabun Cuci Piring Sunlight Pouch 210ml,Kebersihan Rumah,pcs,sabun cuci piring sunlight pouch 210ml,set demo katalog toko - jangan dipakai untuk metrik akhir
+P036,Pewangi Molto Sachet,Kebersihan Rumah,sachet,pewangi molto sachet,set demo katalog toko - jangan dipakai untuk metrik akhir
+P037,Obat Nyamuk Bakar,Lain-lain,pak,obat nyamuk bakar,set demo katalog toko - jangan dipakai untuk metrik akhir
+P038,Korek Api Gas,Lain-lain,pcs,korek api gas,set demo katalog toko - jangan dipakai untuk metrik akhir
+P039,Baterai AA,Lain-lain,pcs,baterai aa,set demo katalog toko - jangan dipakai untuk metrik akhir
+P040,Lilin Batang,Lain-lain,pcs,lilin batang,set demo katalog toko - jangan dipakai untuk metrik akhir

@@ -1,0 +1,41 @@
+product_id,nama_produk,kategori,satuan,harga_beli,harga_jual,stok_minimum,is_favorit,perlu_exp,satuan_timbang,sumber_data
+P001,Beras Medium,Bahan Pokok,kg,12500,14000,10,1,0,1,data simulasi
+P002,Gula Pasir,Bahan Pokok,kg,16500,18000,5,1,0,1,data simulasi
+P003,Telur Ayam,Bahan Pokok,kg,27000,30000,3,1,1,1,data simulasi
+P004,Tepung Terigu Segitiga Biru 1kg,Bahan Pokok,bungkus,11500,13000,3,0,1,0,data simulasi
+P005,Garam Halus 250g,Bahan Pokok,bungkus,2500,3500,5,0,1,0,data simulasi
+P006,Indomie Goreng,Mi & Makanan Instan,bungkus,3000,3500,20,1,1,0,data simulasi
+P007,Indomie Soto,Mi & Makanan Instan,bungkus,2900,3500,15,1,1,0,data simulasi
+P008,Mie Sedaap Goreng,Mi & Makanan Instan,bungkus,2900,3500,10,0,1,0,data simulasi
+P009,Sarimi Isi 2 Ayam Kecap,Mi & Makanan Instan,bungkus,3200,4000,5,0,1,0,data simulasi
+P010,Pop Mie Ayam,Mi & Makanan Instan,pcs,4800,6000,5,0,1,0,data simulasi
+P011,Minyak Goreng Kemasan 1L,Minyak Goreng,pcs,17500,19000,5,1,1,0,data simulasi
+P012,Minyak Goreng Curah,Minyak Goreng,liter,15000,17000,4,0,0,1,data simulasi
+P013,Kecap Manis Bango 220ml,Bumbu & Penyedap,botol,9500,11000,3,0,1,0,data simulasi
+P014,Kecap Manis Sachet,Bumbu & Penyedap,sachet,900,1000,20,0,1,0,data simulasi
+P015,Masako Ayam Sachet,Bumbu & Penyedap,sachet,450,500,30,1,1,0,data simulasi
+P016,Royco Sapi Sachet,Bumbu & Penyedap,sachet,450,500,20,0,1,0,data simulasi
+P017,Saus Sambal Sachet,Bumbu & Penyedap,sachet,450,500,20,0,1,0,data simulasi
+P018,Air Mineral 600ml,Minuman,botol,2800,3500,24,1,1,0,data simulasi
+P019,Teh Botol 350ml,Minuman,botol,3800,5000,12,0,1,0,data simulasi
+P020,Minuman Serbuk Jeruk Sachet,Minuman,sachet,900,1000,20,0,1,0,data simulasi
+P021,Kopi Kapal Api Mix Sachet,Kopi & Teh,sachet,1300,1500,30,1,1,0,data simulasi
+P022,Kopi Good Day Cappuccino Sachet,Kopi & Teh,sachet,1700,2000,20,0,1,0,data simulasi
+P023,Teh Celup Sariwangi isi 25,Kopi & Teh,pak,6500,7500,3,0,1,0,data simulasi
+P024,Susu Kental Manis Kaleng 370g,Susu,kaleng,11500,13000,3,0,1,0,data simulasi
+P025,Susu Kental Manis Sachet,Susu,sachet,1300,1500,20,0,1,0,data simulasi
+P026,Biskuit Roma Kelapa,Makanan Ringan & Roti,bungkus,9000,10500,3,0,1,0,data simulasi
+P027,Wafer Tango Kecil,Makanan Ringan & Roti,bungkus,2000,2500,10,0,1,0,data simulasi
+P028,Kacang Atom 25g,Makanan Ringan & Roti,bungkus,1800,2000,10,0,1,0,data simulasi
+P029,Roti Isi Cokelat,Makanan Ringan & Roti,bungkus,4000,5000,4,0,1,0,data simulasi
+P030,Sabun Mandi Lifebuoy 70g,Perawatan Diri,pcs,3800,4500,6,0,1,0,data simulasi
+P031,Shampo Sachet,Perawatan Diri,sachet,900,1000,20,0,1,0,data simulasi
+P032,Pasta Gigi Pepsodent 75g,Perawatan Diri,pcs,8500,10000,3,0,1,0,data simulasi
+P033,Sikat Gigi,Perawatan Diri,pcs,3500,5000,3,0,0,0,data simulasi
+P034,Deterjen Rinso Sachet,Kebersihan Rumah,sachet,1100,1500,20,0,1,0,data simulasi
+P035,Sabun Cuci Piring Sunlight Pouch 210ml,Kebersihan Rumah,pcs,4200,5000,4,0,1,0,data simulasi
+P036,Pewangi Molto Sachet,Kebersihan Rumah,sachet,800,1000,20,0,1,0,data simulasi
+P037,Obat Nyamuk Bakar,Lain-lain,pak,4000,5000,3,0,0,0,data simulasi
+P038,Korek Api Gas,Lain-lain,pcs,1800,2500,10,0,0,0,data simulasi
+P039,Baterai AA,Lain-lain,pcs,3000,4000,4,0,1,0,data simulasi
+P040,Lilin Batang,Lain-lain,pcs,800,1000,5,0,0,0,data simulasi
